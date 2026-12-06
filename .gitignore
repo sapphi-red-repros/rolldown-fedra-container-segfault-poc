@@ -1,0 +1,5 @@
+/results_*/
+*.tar.gz
+*.rpm
+pkg/*
+!pkg/.gitkeep
