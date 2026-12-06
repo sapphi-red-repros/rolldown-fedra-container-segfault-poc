@@ -21,5 +21,6 @@ NTFY build segfault demo.
 # allow core dump
 ulimit -c unlimited
 
-# this eventually calls `vite build`
-make web
+cd web
+npm ci
+./build.mjs
